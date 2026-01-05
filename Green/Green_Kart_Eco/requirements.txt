@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+requests
+numpy
+scikit-learn 
+xgboost
+scikit-learn
+joblib
